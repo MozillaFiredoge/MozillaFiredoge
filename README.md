@@ -1,7 +1,7 @@
-<h1 align="center">嗨，我是 Firedoge 👋</h1>
+<h1 align="center">Hi, I'm Firedoge 👋</h1>
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=Unboxing+the+blackbox" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=Unboxing+the+black+box" alt="Typing SVG" />
   </a>
 </p>
 <p align="center">
@@ -15,53 +15,53 @@
 
 ---
 
-### 🧠 关于我
+### 🧠 About Me
 
-> *“Unboxing the blackbox——从物理模型到 GPU 内核。”*
+> *Unboxing the black box, from physical models to GPU kernels.*
 
-我是一名本科生，对**高性能计算、系统、数值模拟与强化学习**感兴趣。
+I'm an undergraduate interested in **high-performance computing, computer systems, numerical simulation, and reinforcement learning**.
 
 ---
 
-### 🔧 我正在做的事
+### 🔧 What I'm Working On
 
 <table>
 <tr>
 <td width="33%" valign="top">
-<h4 align="center">⚡ GPU / CPU 性能</h4>
+<h4 align="center">⚡ GPU &amp; CPU Performance</h4>
 <p align="center">
   <img src="https://img.shields.io/badge/CUDA-76B900?style=flat-square&logo=nvidia&logoColor=white" />
   <img src="https://img.shields.io/badge/SIMD%2FAVX2-0071C5?style=flat-square&logo=intel&logoColor=white" />
 </p>
 <ul>
-  <li>CUDA 内核、内存访问、性能分析</li>
-  <li>SIMD / AVX2 与缓存友好优化</li>
-  <li>小语言模型的推理优化</li>
+  <li>Profiling CUDA kernels and memory access patterns</li>
+  <li>Optimizing data layouts for cache locality and AVX2</li>
+  <li>Speeding up inference for small language models</li>
 </ul>
 </td>
 <td width="33%" valign="top">
-<h4 align="center">🌊 数值模拟</h4>
+<h4 align="center">🌊 Numerical Simulation</h4>
 <p align="center">
   <img src="https://img.shields.io/badge/CFD-004C99?style=flat-square" />
   <img src="https://img.shields.io/badge/LBM-9C27B0?style=flat-square" />
 </p>
 <ul>
-  <li>计算流体力学</li>
-  <li>粒子模拟</li>
-  <li>LBM / 动理学方法</li>
-  <li>连接微观动力学与宏观方程</li>
+  <li>Computational fluid dynamics</li>
+  <li>Particle simulations</li>
+  <li>Lattice Boltzmann and other kinetic methods</li>
+  <li>Connecting microscopic dynamics to macroscopic equations</li>
 </ul>
 </td>
 <td width="33%" valign="top">
-<h4 align="center">🎮 交互系统</h4>
+<h4 align="center">🎮 Interactive Systems</h4>
 <p align="center">
   <img src="https://img.shields.io/badge/Minecraft-1976D2?style=flat-square&logo=minecraft&logoColor=white" />
   <img src="https://img.shields.io/badge/Vulkan-A41E22?style=flat-square&logo=vulkan&logoColor=white" />
 </p>
 <ul>
-  <li>以 Minecraft 模组作为实验环境</li>
-  <li>强化学习与仿真</li>
-  <li>图形学 / Vulkan / 底层引擎架构</li>
+  <li>Using Minecraft mods as a testbed</li>
+  <li>Reinforcement learning in simulated environments</li>
+  <li>Graphics, Vulkan, and low-level engine design</li>
 </ul>
 </td>
 </tr>
@@ -69,26 +69,26 @@
 
 ---
 
-### 🚀 精选项目
+### 🚀 Featured Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-<h3 align="center">🔬 hard-sphere-bridge</h3>
+<h3 align="center">🔬 <a href="https://github.com/MozillaFiredoge/hard-sphere-bridge">hard-sphere-bridge</a></h3>
 
 <p align="center">
   <img src="https://img.shields.io/badge/CUDA-6⭐-76B900?style=flat-square&logo=nvidia" alt="stars" />
   <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus" alt="C++" />
-  <img src="https://img.shields.io/badge/HPC-统计物理-9C27B0?style=flat-square" alt="HPC" />
+  <img src="https://img.shields.io/badge/HPC-Statistical_Physics-9C27B0?style=flat-square" alt="HPC" />
 </p>
 
-CUDA 加速的硬球动力学，连接微观粒子模拟、动理学相空间与宏观流场。
+A CUDA simulation of hard-sphere collisions. I use it to study how individual particle trajectories relate to phase-space distributions and macroscopic flow fields.
 
 </td>
 <td width="50%" valign="top">
 
-<h3 align="center">🌪️ Aerodynamics4MC-Core</h3>
+<h3 align="center">🌪️ <a href="https://github.com/MozillaFiredoge/Aerodynamics4MC-Core">Aerodynamics4MC-Core</a></h3>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Java-46⭐-ED8B00?style=flat-square&logo=openjdk" alt="stars" />
@@ -96,34 +96,34 @@ CUDA 加速的硬球动力学，连接微观粒子模拟、动理学相空间与
   <img src="https://img.shields.io/badge/CFD-Minecraft-1976D2?style=flat-square&logo=minecraft" alt="CFD" />
 </p>
 
-一个将实时空气动力学模拟引入游戏的 Minecraft 模组。一项持续进行的实验，融合了**物理模拟、数值方法、GPU 加速与交互式虚拟世界**。
+A Minecraft mod that simulates airflow in real time. I use it to explore how **numerical methods and GPU acceleration** can bring fluid dynamics into an interactive world.
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<h3 align="center">🧠 qwen35-gdn-fp16-lab</h3>
+<h3 align="center">🧠 <a href="https://github.com/MozillaFiredoge/qwen35-gdn-fp16-lab">qwen35-gdn-fp16-lab</a></h3>
 
 <p align="center">
   <img src="https://img.shields.io/badge/CUDA-76B900?style=flat-square&logo=nvidia" alt="CUDA" />
-  <img src="https://img.shields.io/badge/LLM%20推理-性能工程-6A4CFF?style=flat-square" alt="LLM" />
+  <img src="https://img.shields.io/badge/LLM_Inference-Performance-6A4CFF?style=flat-square" alt="LLM" />
 </p>
 
-对 **Gated DeltaNet 推理**的底层研究，聚焦于 FP16/BF16 循环状态存储与 CUDA 性能特征。
+A study of **Gated DeltaNet inference** on CUDA, focusing on how storing the recurrent state in FP16 or BF16 affects kernel performance.
 
 </td>
 <td width="50%" valign="top">
 
-<h3 align="center">🤖 SmartVillager</h3>
+<h3 align="center">🤖 <a href="https://github.com/MozillaFiredoge/SmartVillager">SmartVillager</a></h3>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk" alt="Java" />
-  <img src="https://img.shields.io/badge/强化学习-9C27B0?style=flat-square" alt="RL" />
+  <img src="https://img.shields.io/badge/Reinforcement_Learning-9C27B0?style=flat-square" alt="RL" />
   <img src="https://img.shields.io/badge/Minecraft-1976D2?style=flat-square&logo=minecraft" alt="Minecraft" />
 </p>
 
-在 Minecraft 中进行的强化学习智能体实验。
+Experiments with reinforcement learning agents in Minecraft.
 
 </td>
 </tr>
@@ -131,23 +131,23 @@ CUDA 加速的硬球动力学，连接微观粒子模拟、动理学相空间与
 
 ---
 
-### 🧠 我关心的事
+### 🧠 What Drives Me
 
 <div align="center">
-  <h4>物理 → 数值方法 → 算法 → 系统 → 硬件</h4>
+  <h4>Physics → Numerical Methods → Algorithms → Systems → Hardware</h4>
 </div>
 
-我喜欢跨越抽象边界的问题。我尤其感兴趣的是理解**某个东西为什么慢、不稳定、不准确，或者难以扩展**——然后一路向下追溯问题的根源。
+I like problems that cut across layers of abstraction. When a simulation runs slowly, becomes unstable, loses accuracy, or fails to scale, I want to know **where the problem starts**. Sometimes that means revisiting the equations. Other times it means tracing how a GPU kernel accesses memory.
 
-比起为了学某项技术而做演示，我更倾向于构建能回答真实问题的东西。
+My favorite projects start with a question I can answer by building something.
 
 ---
 
-### 🛠️ 技术栈
+### 🛠️ Tools & Technologies
 
 <div align="center">
 
-**编程语言**
+**Languages**
 
 <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
 <img src="https://img.shields.io/badge/CUDA_C++-76B900?style=for-the-badge&logo=nvidia&logoColor=white" alt="CUDA" />
@@ -155,7 +155,7 @@ CUDA 加速的硬球动力学，连接微观粒子模拟、动理学相空间与
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
 <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C" />
 
-**系统**
+**Systems & Tooling**
 
 <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
@@ -163,33 +163,33 @@ CUDA 加速的硬球动力学，连接微观粒子模拟、动理学相空间与
 <img src="https://img.shields.io/badge/Vulkan-A41E22?style=for-the-badge&logo=vulkan&logoColor=white" alt="Vulkan" />
 <img src="https://img.shields.io/badge/OpenCL-0086B3?style=for-the-badge" alt="OpenCL" />
 
-**机器学习 / 计算**
+**Machine Learning & Scientific Computing**
 
 <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
 <img src="https://img.shields.io/badge/CUDA-76B900?style=for-the-badge&logo=nvidia&logoColor=white" alt="CUDA" />
-<img src="https://img.shields.io/badge/强化学习-9C27B0?style=for-the-badge" alt="RL" />
-<img src="https://img.shields.io/badge/数值计算-004C99?style=for-the-badge" alt="Numerical" />
+<img src="https://img.shields.io/badge/Reinforcement_Learning-9C27B0?style=for-the-badge" alt="RL" />
+<img src="https://img.shields.io/badge/Numerical_Computing-004C99?style=for-the-badge" alt="Numerical" />
 
 </div>
 
 ---
 
-### 🌱 当前探索
+### 🌱 Currently Exploring
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/GPU_内核优化-76B900?style=for-the-badge&logo=nvidia&logoColor=white" />
-<img src="https://img.shields.io/badge/AVX2_/_SIMD-0071C5?style=for-the-badge&logo=intel&logoColor=white" />
-<img src="https://img.shields.io/badge/高效_LLM_推理-6A4CFF?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Vulkan_&_实时渲染-A41E22?style=for-the-badge&logo=vulkan&logoColor=white" />
-<img src="https://img.shields.io/badge/高性能仿真-004C99?style=for-the-badge" />
-<img src="https://img.shields.io/badge/虚拟世界_&_物理-1976D2?style=for-the-badge" />
+<img src="https://img.shields.io/badge/GPU_Kernel_Optimization-76B900?style=for-the-badge&logo=nvidia&logoColor=white" />
+<img src="https://img.shields.io/badge/AVX2_%2F_SIMD-0071C5?style=for-the-badge&logo=intel&logoColor=white" />
+<img src="https://img.shields.io/badge/Efficient_LLM_Inference-6A4CFF?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Vulkan_%26_Real_Time_Rendering-A41E22?style=for-the-badge&logo=vulkan&logoColor=white" />
+<img src="https://img.shields.io/badge/High_Performance_Simulation-004C99?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Virtual_Worlds_%26_Physics-1976D2?style=for-the-badge" />
 
 </div>
 
 ---
 
-### 📊 GitHub 统计
+### 📊 GitHub Stats
 
 <div align="center">
 
@@ -208,12 +208,12 @@ CUDA 加速的硬球动力学，连接微观粒子模拟、动理学相空间与
 
 ---
 
-### 其他平台
+### Elsewhere
 
 <div align="center">
 
 <a href="https://space.bilibili.com/11824929">
-  <img src="https://img.shields.io/badge/Bilibili-📺_模拟_&_实验-00A1D6?style=for-the-badge&logo=bilibili&logoColor=white" alt="Bilibili" />
+  <img src="https://img.shields.io/badge/Bilibili-📺_Simulations_%26_Experiments-00A1D6?style=for-the-badge&logo=bilibili&logoColor=white" alt="Bilibili" />
 </a>
 
 
