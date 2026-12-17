@@ -2,6 +2,8 @@
 <p align="center"><strong>Computational Physics · High-Performance Computing</strong></p>
 <p align="center"><em>Unboxing the black box, from physical models to GPU kernels.</em></p>
 
+![A six-wheeled rover overlooking a sunlit canyon on Mars.](assets/mars.webp)
+
 I'm an undergraduate building simulations and studying how they run on CPUs and GPUs. One question keeps bringing me back to real-time physics: **How much of the physical world can we simulate in 16.7 milliseconds?**
 
 I like to start with a phenomenon I can observe, work out which parts of the model explain it, and measure what happens when I simplify the computation.
@@ -19,6 +21,8 @@ I like to start with a phenomenon I can observe, work out which parts of the mod
 ### [Aerodynamics4MC](https://github.com/MozillaFiredoge/Aerodynamics4MC-Core) ![GitHub stars](https://img.shields.io/github/stars/MozillaFiredoge/Aerodynamics4MC-Core?style=flat-square&label=Stars)
 
 I built a wind and weather system for Minecraft. The server maintains a shared, large-scale weather simulation. Clients can run a finer fluid simulation locally to visualize airflow around structures. Other mods can sample the wind through a [Java API](https://github.com/MozillaFiredoge/Aerodynamics4MC-Core#wind-sampling-api-for-mod-developers).
+
+![Aerodynamics4MC flight test in Minecraft showing the wing profile, angle of attack, lift, and drag in real time.](https://raw.githubusercontent.com/MozillaFiredoge/Aerodynamics4MC-Core/95ac77881f2dcaa77372b1061d19ce2dcb2f1938/docs/flight_test_UI.gif)
 
 ### [Qwen3.5 · Gated DeltaNet State Precision](https://github.com/MozillaFiredoge/qwen35-gdn-fp16-lab) ![GitHub stars](https://img.shields.io/github/stars/MozillaFiredoge/qwen35-gdn-fp16-lab?style=flat-square&label=Stars)
 
