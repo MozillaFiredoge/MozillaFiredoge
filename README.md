@@ -1,42 +1,44 @@
-<h1 align="center">Hi, I'm Firedoge 👋</h1>
-<p align="center"><strong>Computational Physics · High-Performance Computing</strong></p>
-<p align="center"><em>Unboxing the black box, from physical models to GPU kernels.</em></p>
-
 ![A six-wheeled rover overlooking a sunlit canyon on Mars.](assets/mars.webp)
 
-I'm an undergraduate building simulations and studying how they run on CPUs and GPUs. One question keeps bringing me back to real-time physics: **How much of the physical world can we simulate in 16.7 milliseconds?**
+# How much physics fits in 16.7 ms?
 
-I like to start with a phenomenon I can observe, work out which parts of the model explain it, and measure what happens when I simplify the computation.
+I'm **Firedoge**, an undergraduate working on computational physics and high-performance computing. I build CPU and GPU simulations and study which physical effects I can capture at 60 frames per second.
 
 ## Selected projects
 
-### [Hard-Sphere Bridge](https://github.com/MozillaFiredoge/hard-sphere-bridge) ![GitHub stars](https://img.shields.io/github/stars/MozillaFiredoge/hard-sphere-bridge?style=flat-square&label=Stars)
+<table>
+<tr>
+<td width="47%" valign="top">
+  <p><a href="https://raw.githubusercontent.com/MozillaFiredoge/hard-sphere-bridge/main/docs/assets/micro-meso-macro-overview.png"><img width="100%" src="https://raw.githubusercontent.com/MozillaFiredoge/hard-sphere-bridge/main/docs/assets/micro-meso-macro-overview.png" alt="Shock tube showing particle positions, the phase-space distribution and fluid profiles compared with an Euler solution"></a></p>
+  <p><strong><a href="https://github.com/MozillaFiredoge/hard-sphere-bridge">Hard-Sphere Bridge</a></strong><br>
+  I simulated <strong>1,048,576 hard spheres</strong> in CUDA to see how a shock wave emerges from particle collisions.</p>
+</td>
+<td width="53%" valign="top">
+  <p><a href="https://raw.githubusercontent.com/MozillaFiredoge/Aerodynamics4MC-Core/95ac77881f2dcaa77372b1061d19ce2dcb2f1938/docs/flight_test_UI.gif"><img width="100%" src="https://raw.githubusercontent.com/MozillaFiredoge/Aerodynamics4MC-Core/95ac77881f2dcaa77372b1061d19ce2dcb2f1938/docs/flight_test_UI.gif" alt="Minecraft flight test with live readings of angle of attack, lift and drag"></a></p>
+  <p><strong><a href="https://github.com/MozillaFiredoge/Aerodynamics4MC-Core">Aero&shy;dynamics4MC</a></strong><br>
+  I built a wind simulation for <strong>Minecraft</strong>. The flight test tracks lift, drag and angle of attack in real time.</p>
+</td>
+</tr>
+<tr>
+<td width="47%" valign="top">
+  <p><strong><a href="https://github.com/MozillaFiredoge/qwen35-gdn-fp16-lab">Qwen3.5 GDN</a></strong><br>
+  FP16 cut the S cache from <strong>48 to 24&nbsp;MiB</strong> per slot. The 0.79% speed gain was within measurement noise.</p>
+</td>
+<td width="53%" valign="top">
+  <p><strong><a href="https://github.com/MozillaFiredoge/SmartVillager">SmartVillager</a></strong><br>
+  Watch agents learn to survive on one Minecraft server with up to <strong>256 solo arenas</strong> or <strong>64 team arenas</strong>.</p>
+</td>
+</tr>
+</table>
 
-**When do individual collisions start to look like fluid flow?** In this CUDA shock-tube experiment, I simulated 1,048,576 hard spheres using only free flight and elastic collisions. I then reconstructed the flow from the particles and compared it with an independent Euler solution.
-
-[![Three views of a shock tube at the same instant. A sample of particles on the left, the position–velocity distribution in the center, and fluid fields compared with an Euler solution on the right.](https://raw.githubusercontent.com/MozillaFiredoge/hard-sphere-bridge/main/docs/assets/micro-meso-macro-overview.png)](https://github.com/MozillaFiredoge/hard-sphere-bridge#from-particles-to-fields)
-
-*The left panel shows 2,048 particles. The other two use all 1,048,576. The Euler solution serves only as a reference.*
-
-### [Aerodynamics4MC](https://github.com/MozillaFiredoge/Aerodynamics4MC-Core) ![GitHub stars](https://img.shields.io/github/stars/MozillaFiredoge/Aerodynamics4MC-Core?style=flat-square&label=Stars)
-
-I built a wind and weather system for Minecraft. The server maintains a shared, large-scale weather simulation. Clients can run a finer fluid simulation locally to visualize airflow around structures. Other mods can sample the wind through a [Java API](https://github.com/MozillaFiredoge/Aerodynamics4MC-Core#wind-sampling-api-for-mod-developers).
-
-![Aerodynamics4MC flight test in Minecraft showing the wing profile, angle of attack, lift, and drag in real time.](https://raw.githubusercontent.com/MozillaFiredoge/Aerodynamics4MC-Core/95ac77881f2dcaa77372b1061d19ce2dcb2f1938/docs/flight_test_UI.gif)
-
-### [Qwen3.5 · Gated DeltaNet State Precision](https://github.com/MozillaFiredoge/qwen35-gdn-fp16-lab) ![GitHub stars](https://img.shields.io/github/stars/MozillaFiredoge/qwen35-gdn-fp16-lab?style=flat-square&label=Stars)
-
-In [experiments with llama.cpp](https://github.com/MozillaFiredoge/qwen35-gdn-fp16-lab/blob/main/README_EN.md), I stored the recurrent state in FP16 while keeping kernel arithmetic in FP32. On an RTX 3050 Ti Laptop GPU, this **halved the per-slot S cache from 48 to 24 MiB** for Qwen3.5-4B. Single-stream generation speed rose by just 0.79%, within run-to-run variation.
-
-### [SmartVillager](https://github.com/MozillaFiredoge/SmartVillager) ![GitHub stars](https://img.shields.io/github/stars/MozillaFiredoge/SmartVillager?style=flat-square&label=Stars)
-
-I built a reinforcement learning environment where you can join a Minecraft server and watch agents act as they train in real time. [Two experiments](https://github.com/MozillaFiredoge/SmartVillager/blob/main/docs/results.md) explore survival against a zombie with PPO and cooperative village defense with MAPPO. The server supports up to 256 solo arenas or 64 team arenas.
-
-## How I work
+## Unboxing the black box
 
 **Physics → Numerical methods → Algorithms → Systems → Hardware**
 
-When a simulation slows down or drifts away from a reference solution, I like tracing the problem across those layers. That can take me from the assumptions behind an equation to the way a CUDA kernel reads memory.
+When a simulation drifts from a reference solution or misses its frame budget, I trace the problem from the equations down to the way a GPU kernel reads memory.
+
+<details>
+<summary>Tools and methods</summary>
 
 | Area | Tools and methods |
 | --- | --- |
@@ -45,15 +47,30 @@ When a simulation slows down or drifts away from a reference solution, I like tr
 | Interactive systems | Java, Minecraft modding, Vulkan |
 | Machine learning | Python, PyTorch, reinforcement learning, inference optimization |
 
-[Watch my simulations and experiments on Bilibili](https://space.bilibili.com/11824929)
+</details>
+
+<details>
+<summary>Project notes and results</summary>
+
+- [Hard-Sphere Bridge · From particles to fields](https://github.com/MozillaFiredoge/hard-sphere-bridge#from-particles-to-fields) shows 2,048 sample particles alongside distributions and fields computed from all 1,048,576. The Euler solution is an independent reference.
+- [Aerodynamics4MC · Wind sampling API](https://github.com/MozillaFiredoge/Aerodynamics4MC-Core#wind-sampling-api-for-mod-developers) connects other mods to a shared weather model. Clients can simulate local airflow at higher resolution.
+- [Qwen3.5 · Gated DeltaNet benchmarks in llama.cpp](https://github.com/MozillaFiredoge/qwen35-gdn-fp16-lab/blob/main/README_EN.md) compare FP16 and FP32 state storage on an RTX 3050 Ti Laptop GPU. Kernel arithmetic stays in FP32.
+- [SmartVillager · PPO and MAPPO experiments](https://github.com/MozillaFiredoge/SmartVillager/blob/main/docs/results.md) cover solo survival against a zombie and cooperative village defense.
+
+</details>
 
 <details>
 <summary>GitHub stats</summary>
 
+[![Hard-Sphere Bridge stars](https://img.shields.io/github/stars/MozillaFiredoge/hard-sphere-bridge?style=flat-square&label=Hard-Sphere%20Bridge)](https://github.com/MozillaFiredoge/hard-sphere-bridge/stargazers)
+[![Aerodynamics4MC stars](https://img.shields.io/github/stars/MozillaFiredoge/Aerodynamics4MC-Core?style=flat-square&label=A4MC)](https://github.com/MozillaFiredoge/Aerodynamics4MC-Core/stargazers)
+[![Qwen3.5 stars](https://img.shields.io/github/stars/MozillaFiredoge/qwen35-gdn-fp16-lab?style=flat-square&label=Qwen3.5)](https://github.com/MozillaFiredoge/qwen35-gdn-fp16-lab/stargazers)
+[![SmartVillager stars](https://img.shields.io/github/stars/MozillaFiredoge/SmartVillager?style=flat-square&label=SmartVillager)](https://github.com/MozillaFiredoge/SmartVillager/stargazers)
+
 <div align="center">
 
-<img height="180em" src="https://github-stats-extended.vercel.app/api?username=MozillaFiredoge&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-<img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=MozillaFiredoge&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
+<img height="180" src="https://github-stats-extended.vercel.app/api?username=MozillaFiredoge&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" />
+<img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=MozillaFiredoge&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
 
 <br/>
 
@@ -64,3 +81,5 @@ When a simulation slows down or drifts away from a reference solution, I like tr
 </div>
 
 </details>
+
+[Watch my simulations on Bilibili](https://space.bilibili.com/11824929)
